@@ -1,0 +1,15 @@
+/* The Gilded Creel — page frame. The game itself is one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10182b; }
+body {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, "Times New Roman", serif; color: #f3e9d2;
+}
+#stage { width: min(1280px, 100vw); }
+#lake {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .55); background: #87b7d9; cursor: pointer;
+  user-select: none; -webkit-user-select: none; touch-action: none;
+}
+#hint { text-align: center; padding: 8px 4px 2px; font-size: 15px; color: #cdbfa3; }
+#hint b { color: #ffd97a; }
